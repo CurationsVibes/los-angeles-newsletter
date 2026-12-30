@@ -10,6 +10,7 @@ VIBES covers [new eats in Los Angeles](https://www.curationsla.com/vibes/eats), 
 
 The Markdown archive starts with the December 17, 2026 edition. Each issue gets one dated file after it appears on CurationsLA. Search the text by neighborhood, venue or dish to find a story you remember.
 
+- [December 30, 2026 · 🧥 🤙 Poncho Vibes](editions/2026/2026-12-30-poncho-vibes.md)
 - [December 17, 2026 · 🐧 🤙 Penguin Vibes](editions/2026/2026-12-17-penguin-vibes.md)
 
 ## Citing a story
